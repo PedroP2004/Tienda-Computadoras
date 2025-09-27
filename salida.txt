@@ -1,0 +1,6 @@
+=== TIENDA DE TELÉFONOS ===
+
+=== PRODUCTOS ===
+555,Toshiba,Arurs,1500.0,20,8,4,windows,Telefono
+
+=== CLIENTES ===
